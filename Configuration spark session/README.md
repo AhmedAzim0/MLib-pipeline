@@ -19,7 +19,7 @@ Initializes a lightweight PySpark environment for processing a small cardiovascu
 
 - `DATA = "/data/heart"`: Dataset directory.
 - `MODELS = "/models"`: Directory for saving trained models.
-- `SEED = 42`: Ensures reproducibility in random operations and dataset splitting.
+- `SEED = 42`: Ensures reproducibility in random operations and dataset splitting..
 
 ## Logging & Initialization
 
