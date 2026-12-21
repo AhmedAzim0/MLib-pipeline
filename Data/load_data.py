@@ -5,7 +5,7 @@ from pathlib import Path
 from pyspark.sql import SparkSession, functions as F
 from pyspark.sql.types import StructType, StructField, IntegerType, DoubleType
 
-DATA_PATH = os.getenv("DATA_PATH", str(Path(__file__).parent / "cardio_train.csv"))
+DATA_PATH = os.getenv("DATA_PATH", str(Path(__file__).parent / "heart" / "cardio_train.csv"))
 
 SCHEMA = StructType([
     StructField("id", IntegerType()),
